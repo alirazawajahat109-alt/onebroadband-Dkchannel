@@ -1,0 +1,6 @@
+{
+  "name": "One Broadband DK Channel - Ahmedabad",
+  "description": "Authorized One Broadband Partner in Ahmedabad offering high-speed fiber internet and combo plans with live TV & OTT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
